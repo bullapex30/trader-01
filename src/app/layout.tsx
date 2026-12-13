@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     default: "Trader-01",
     template: "%s · Trader-01",
   },
-  description: "Track markets, plan trades and review your performance.",
+  description: "Copy our forex trading robot into your own MT5 account. No MT5 install, no EA, no VPS.",
 };
 
 export const viewport: Viewport = {

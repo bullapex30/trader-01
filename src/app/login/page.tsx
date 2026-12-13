@@ -31,6 +31,10 @@ export default function LoginPage() {
         </div>
 
         <p className="mt-6 text-center text-sm text-white/50">
+          New here?{" "}
+          <Link href="/register" className="text-emerald-400 hover:text-emerald-300">Create an account</Link>
+        </p>
+        <p className="mt-3 text-center text-sm text-white/50">
           <Link href="/" className="hover:text-white">← Back to home</Link>
         </p>
       </div>
