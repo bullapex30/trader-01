@@ -5,8 +5,10 @@ import { useState } from "react";
 import { Logo } from "./logo";
 
 const links = [
+  { href: "/#how-it-works", label: "How it works" },
   { href: "/#features", label: "Features" },
-  { href: "/#markets", label: "Markets" },
+  { href: "/#brokers", label: "Brokers" },
+  { href: "/dashboard", label: "Dashboard" },
 ];
 
 export function SiteHeader() {
