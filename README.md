@@ -3,9 +3,11 @@
 Website for a multi-broker forex copy-trading service: customers connect their own MetaTrader 5
 account and our cloud copies the master robot's trades into it. No MT5 install, no EA, no VPS for them.
 
-Status: **website screens only.** No form sends or saves anything yet, and every figure on the
-dashboard and admin pages is labelled "Sample data". The copy engine (Python, runs on a VPS) and
-the broker connections come later.
+The copy engine is in [`engine/`](engine/README.md) (Python, runs on a VPS, tested against a mock
+provider; the MetaApi provider isn't built yet).
+
+Website status: **screens only.** No form sends or saves anything yet, and every figure on the
+dashboard and admin pages is labelled "Sample data".
 
 ## Stack
 
